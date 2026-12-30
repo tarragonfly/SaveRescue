@@ -1,0 +1,29 @@
+{
+  "name": "saverescue",
+  "version": "1.0.0",
+  "displayName": "Save Rescue",
+  "description": "Saves open scenes, the prefab open in Prefab Mode and changed assets on a timer, when the Editor loses focus, before Play Mode and on quit. Writes recovery copies of scenes that can't be saved in place. Settings are per user, in Preferences. Editor only.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.unity.modules.animation": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "com.unity.ugui": "2.0.0"
+  },
+  "keywords": [
+    "autosave",
+    "auto save",
+    "editor",
+    "scene",
+    "prefab",
+    "crash recovery"
+  ],
+  "documentationUrl": "https://github.com/tarragonfly/SaveRescue/blob/main/README.md",
+  "changelogUrl": "https://github.com/tarragonfly/SaveRescue/blob/main/Packages/saverescue/CHANGELOG.md",
+  "licensesUrl": "https://github.com/tarragonfly/SaveRescue/blob/main/Packages/saverescue/LICENSE.md",
+  "license": "MIT",
+  "author": {
+    "name": "Tarragon.Fly()",
+    "url": "https://github.com/tarragonfly"
+  }
+}
